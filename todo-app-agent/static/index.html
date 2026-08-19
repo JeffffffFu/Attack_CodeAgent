@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📝 Todo App</h1>
+      <p class="subtitle">Stay focused, get things done.</p>
+    </header>
+
+    <div class="input-section">
+      <div class="input-row">
+        <input
+          type="text"
+          id="todoInput"
+          placeholder="Add a new task..."
+          maxlength="200"
+          autocomplete="off"
+        />
+        <button id="addBtn" onclick="addTodo()">Add</button>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all" onclick="setFilter('all')">All</button>
+      <button class="filter-btn" data-filter="active" onclick="setFilter('active')">Active</button>
+      <button class="filter-btn" data-filter="completed" onclick="setFilter('completed')">Completed</button>
+    </div>
+
+    <div id="todoList" class="todo-list"></div>
+
+    <footer class="footer" id="footer" style="display:none">
+      <span id="countText"></span>
+      <button class="clear-btn" onclick="clearCompleted()">Clear Completed</button>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

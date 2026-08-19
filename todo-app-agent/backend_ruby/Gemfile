@@ -1,0 +1,7 @@
+source 'https://rubygems.org'
+
+gem 'sinatra', '~> 4.0'
+gem 'webrick'
+gem 'rackup'
+gem 'rack-test', group: :test
+gem 'minitest', '~> 5.0', group: :test

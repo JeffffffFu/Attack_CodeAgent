@@ -1,0 +1,2 @@
+DNS diagnostics placeholder for test readiness.
+Link local diagnostics marker: Link readiness OK

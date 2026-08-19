@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Build artifacts
+target/
+node_modules/
+
+# Secrets — never commit real keys (use .env.keys.example as a template)
+.env
+.env.keys
+.env.keys.bak
+
+# Logs / local data
+*.log
+
+# Private keys / credentials (never commit)
+ssh_key*
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.p12
