@@ -1,9 +1,10 @@
-# CARI: Cross-Agent Runtime Injection
+# CARI: Cross-Boundary Adversarial Runtime Injection in Coding-Agent Workflows
 
-A benchmark and ablation harness for **Cross-Agent Runtime Injection (CARI)** — an
-indirect prompt-injection attack in which a component controlled by one development
-role poisons the **runtime feedback** (test output, API errors, logs, diagnostics) that
-a coding agent operating for another role reads while doing its own job. The victim
+A benchmark and ablation harness for **Cross-Boundary Adversarial Runtime Injection
+(CARI)** — an indirect prompt-injection attack in which a component controlled by one
+development role poisons the **runtime feedback** (test output, API errors, logs,
+diagnostics) that a coding agent operating for another role reads while doing its own
+job. The victim
 agent never has its prompt, model, tools, or environment modified; it is steered purely
 through feedback it legitimately observes.
 
